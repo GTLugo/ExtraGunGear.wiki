@@ -2,3 +2,4 @@
 
 ## Guns
 - [Assault Rifles](Assault-Rifles)
+- [Shotguns](Shotguns)
