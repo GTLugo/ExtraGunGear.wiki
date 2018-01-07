@@ -1,4 +1,4 @@
-## Pre-Hardmode:
+# Pre-Hardmode:
 ### Double Barrel Musket
 ![](http://i.imgur.com/TeMAu88.png)
 - Upgraded Musket
@@ -17,7 +17,7 @@
 - Fires a burst of three bullets.  Only the first uses ammo
 - Crafted with hellstone bars, a Handgun, and a Boomstick
 
-## Hardmode:
+# Hardmode:
 
 ### Big Ben
 ![](http://i.imgur.com/708VMUY.png)
