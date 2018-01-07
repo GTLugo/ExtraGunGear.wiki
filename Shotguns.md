@@ -1,10 +1,10 @@
-## Pre-Hardmode:
+# Pre-Hardmode:
 ### Pipe Shotgun
 ![](https://i.imgur.com/gRoyYTN.png)
 - Early game shotgun
 - Crafted with copper/tin bars and wood
 
-## Hardmode:
+# Hardmode:
 ### Hallowed Spreader
 ![](https://i.imgur.com/5581xvO.png)
 - Post-Mechanical boss shotgun
