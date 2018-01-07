@@ -1,0 +1,5 @@
+Welcome to the ExtraGunslingerGear wiki!
+
+This mod adds new guns to the game, such as  shotguns and burst fire assault rifles (similar to the Clockwork Assault Rifle), and other gear that could be useful to a gunslinger, such as (expensive) infinite ammo, new accessories, pre-hardmode armor, and more. 
+
+If you know about any bugs, please report them in the Issues tab above. Feedback is always appreciated!
