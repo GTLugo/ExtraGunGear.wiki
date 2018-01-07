@@ -23,7 +23,7 @@
 **Big Ben**
 - Upgraded Grandfather Assault Rifle
 - Fires a burst of four bullets.  Only the first uses ammo
-- Crafted with a Clockwork Assault Rifle, adamantite bars, illegal gun parts, and souls of might
+- Crafted with a Clockwork Assault Rifle, adamantite/titanium bars, illegal gun parts, and souls of might
 
 ![](http://i.imgur.com/E8gEbNJ.png)
 **Pitcher's Pitfall**
