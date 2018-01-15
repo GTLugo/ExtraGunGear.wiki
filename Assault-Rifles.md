@@ -12,7 +12,7 @@
 - Crafted with an Undertaker, crimtane bars, and tissue samples
 
 ### Hellfire Assault Rifle
-![](http://i.imgur.com/M0mzNmD.png) 
+![](https://i.imgur.com/DJVLods.png) 
 - Hellstone rifle
 - Fires a burst of three bullets.  Only the first uses ammo
 - Crafted with hellstone bars, a Handgun, and a Boomstick
