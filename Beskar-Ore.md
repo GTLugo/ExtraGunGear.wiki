@@ -1,0 +1,1 @@
+Beskar ore spawns after you kill the Sun God and generates in the ash in the Underworld.
