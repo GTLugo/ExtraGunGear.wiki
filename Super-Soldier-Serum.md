@@ -1,0 +1,1 @@
+The Super Soldier Serum is an item that permanently increases all stats and increases max health by 100.  It can be obtained by crafting the Serum Research papers with the ingredients listed when the papers are given to the guide.  (The papers are dropped by Sun God in expert mode.)
