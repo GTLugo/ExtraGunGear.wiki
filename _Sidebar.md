@@ -10,4 +10,4 @@
 - [Accessories](Accessories)
 - [Tools](Tools)
 ## Materials
-- [Beskar Ore](Beskar Ore)
+- [Beskar Ore](Beskar-Ore)
