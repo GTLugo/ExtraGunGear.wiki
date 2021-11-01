@@ -1,6 +1,6 @@
 ### Welcome to the Extra Gunslinger Gear wiki, where most of the mod information is kept!
 
-![](https://imgur.com/wS66STu)
+[](https://imgur.com/wS66STu)
 
 This wiki is unfinished, please help any way you can!
 
