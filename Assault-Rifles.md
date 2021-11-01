@@ -3,13 +3,13 @@
 ![](http://i.imgur.com/TeMAu88.png)
 - An upgraded version of the Musket
 - Slowly fires a burst of two powerful bullets.  Only the first uses ammo
-- Crafted with 2 Muskets, demonite bars, and shadow scales.
+- Crafted with 2 [muskets](https://terraria.fandom.com/wiki/Musket), [Demonite Bars](https://terraria.fandom.com/wiki/Demonite_Bar), and [Shadow scales](https://terraria.fandom.com/wiki/Shadow_Scale)
 
 ### Rend Asunder
 ![](http://i.imgur.com/nfPZokz.png)
 - An upgraded version of the Undertaker
 - Quickly fires a burst of two weaker bullets.  Only the first uses ammo
-- Crafted with an Undertaker, crimtane bars, and tissue samples
+- Crafted with an [Undertaker](https://terraria.fandom.com/wiki/The_Undertaker), [Crimtane bars](https://terraria.fandom.com/wiki/Crimtane_Bar), and [Tissue samples](https://terraria.fandom.com/wiki/Tissue_Sample)
 
 ### Hellfire Assault Rifle
 ![](https://i.imgur.com/DJVLods.png) 
