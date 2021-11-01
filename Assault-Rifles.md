@@ -3,7 +3,7 @@
 ![](http://i.imgur.com/TeMAu88.png)
 - Upgraded Musket
 - Slowly fires a burst of two powerful bullets.  Only the first uses ammo
-- Crafted with a Musket, demonite bars, and shadow scales
+- Crafted with 2 Muskets, demonite bars, and shadow scales.
 
 ### Rend Asunder
 ![](http://i.imgur.com/nfPZokz.png)
