@@ -1,13 +1,13 @@
 # Pre-Hardmode:
 ### Double Barrel Musket
 ![](http://i.imgur.com/TeMAu88.png)
-- Upgraded Musket
+- An upgraded version of the Musket
 - Slowly fires a burst of two powerful bullets.  Only the first uses ammo
 - Crafted with 2 Muskets, demonite bars, and shadow scales.
 
 ### Rend Asunder
 ![](http://i.imgur.com/nfPZokz.png)
-- Upgraded The Undertaker
+- An upgraded version of the Undertaker
 - Quickly fires a burst of two weaker bullets.  Only the first uses ammo
 - Crafted with an Undertaker, crimtane bars, and tissue samples
 
