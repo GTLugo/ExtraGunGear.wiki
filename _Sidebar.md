@@ -14,4 +14,4 @@
 ## Materials
 - [Beskar](Beskar-Ore)
 ## NPCs
-- [Sun God]()
+- [Sun God](https://github.com/GTLugo/ExtraGunGear/wiki/Sun-God)
