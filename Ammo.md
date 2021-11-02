@@ -11,4 +11,22 @@ and obtaining Souls of Sight
 ## New Ammo Types
 ![](http://i.imgur.com/nmv89gO.png)
 **Incendiary Bullet**
+"you best head for the hills, i'm on fire"
+
 - Inflicts On Fire debuff
+- 12 ranged damage 
+- 41% critical strike chance 
+- very weak knockback
+
+**Friendly fire rounds**
+- harms friendly NPCs and yourself
+- 4 ranged damage 
+- 41% critical strike chance 
+- Extremely weak Knockback
+
+**stone bullets**
+"simple, yet effective"
+
+- 4 ranged damage
+- 41% critical strike chance 
+- Extremely weak knockback
