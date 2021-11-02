@@ -1,4 +1,4 @@
-# Pre-Hardmode:
+## Pre-Hardmode:
 
 ### Outlaw Outfit
 ![](http://i.imgur.com/2bzJRZG.png)![](http://i.imgur.com/s9IJVBk.png)![](http://i.imgur.com/yONyPdO.png)
@@ -13,3 +13,7 @@
 - 2 defense
 - Applies the hunter potion effect
 - Crafted with Goggles, hunter potions, and meteorite bars
+
+## post-moon lord
+
+### mandolorian outfit 
