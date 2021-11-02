@@ -24,3 +24,11 @@
 - very slow speed
 - very weak knockback
 - Crafted with an [Undertaker](https://terraria.fandom.com/wiki/The_Undertaker), 20 [Crimtane bars](https://terraria.fandom.com/wiki/Crimtane_Bar), and 30 [Tissue samples](https://terraria.fandom.com/wiki/Tissue_Sample)
+
+## Hardmode
+
+### golden gun
+
+- 
+- 
+- 
