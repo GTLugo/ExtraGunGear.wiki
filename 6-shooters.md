@@ -1,3 +1,7 @@
+### Notes
+
+- all guns in this catagorey have a uniqe ability to fire 6 bullet in rapid sucsession
+
 ### Pre-hardmode
 
 **peacekeeper**
@@ -14,7 +18,6 @@
 ![](http://i.imgur.com/nfPZokz.png)
 "An assassin's right hand man"
 
-- An upgraded version of the Undertaker
 - 35 ranged damage
 - 41% critical chance
 - very slow speed
