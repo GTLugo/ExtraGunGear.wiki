@@ -11,6 +11,14 @@
 - Fires a burst of three bullets.  Only the first shot uses ammo
 - Crafted with 15 [Hellstone bars](https://terraria.fandom.com/wiki/Hellstone_Bar), and 30 [Bones](https://terraria.fandom.com/wiki/Bone)
 
+### silver assault rifle
+
+- fires a bust of bullets. only the first shot uses ammo
+
+### tungsten assault rifle
+
+- fires a bust of bullets. only the first shot uses ammo
+
 # Hardmode:
 
 ### Big Ben
