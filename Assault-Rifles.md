@@ -4,20 +4,20 @@
 - An upgraded version of the Musket
 - Slowly reload,powerful bullets.
 - deals damage
-- Crafted with 2 [muskets](https://terraria.fandom.com/wiki/Musket), [Demonite Bars](https://terraria.fandom.com/wiki/Demonite_Bar), and [Shadow scales](https://terraria.fandom.com/wiki/Shadow_Scale)
+- Crafted with a [musket](https://terraria.fandom.com/wiki/Musket), 20 [Demonite Bars](https://terraria.fandom.com/wiki/Demonite_Bar), and 12 [Shadow scales](https://terraria.fandom.com/wiki/Shadow_Scale)
 
 ### Rend Asunder
 ![](http://i.imgur.com/nfPZokz.png)
 - An upgraded version of the Undertaker
 - Quick reload,weak bullets.
 - deals damage 
-- Crafted with an [Undertaker](https://terraria.fandom.com/wiki/The_Undertaker), [Crimtane bars](https://terraria.fandom.com/wiki/Crimtane_Bar), and [Tissue samples](https://terraria.fandom.com/wiki/Tissue_Sample)
+- Crafted with an [Undertaker](https://terraria.fandom.com/wiki/The_Undertaker), 20 [Crimtane bars](https://terraria.fandom.com/wiki/Crimtane_Bar), and 30 [Tissue samples](https://terraria.fandom.com/wiki/Tissue_Sample)
 
 ### Hellfire Assault Rifle
 ![](https://i.imgur.com/DJVLods.png) 
 - Hellstone rifle
 - Fires a burst of three bullets.  Only the first uses ammo
-- Crafted with hellstone bars, a Handgun, and a Boomstick
+- Crafted with 15 [Hellstone bars](https://terraria.fandom.com/wiki/Hellstone_Bar), and 30 [Bones](https://terraria.fandom.com/wiki/Bone)
 
 # Hardmode:
 
@@ -25,7 +25,7 @@
 ![](http://i.imgur.com/708VMUY.png)
 - Upgraded Grandfather Assault Rifle
 - Fires a burst of four bullets.  Only the first uses ammo
-- Crafted with a Clockwork Assault Rifle, adamantite/titanium bars, illegal gun parts, and souls of might
+- Crafted with a [Clockwork assault rifle](https://terraria.fandom.com/wiki/Clockwork_Assault_Rifle), adamantite/titanium bars, [Illegal gun parts](https://terraria.fandom.com/wiki/Illegal_Gun_Parts), and souls of might
 
 ### Pitcher's Pitfall
 ![](http://i.imgur.com/E8gEbNJ.png)
@@ -36,7 +36,7 @@
 ### Shroomite Assault Rifle
 ![](http://i.imgur.com/lMiE8eC.png)
 - Fires a burst of four bullets.  Only the first uses ammo
-- Crafted with shroomite bars and souls of might
+- Crafted with 35 shroomite bars and 15 souls of might
 
 ### Decapitator
 ![](http://i.imgur.com/2WKsCqF.png)
@@ -48,4 +48,4 @@
 ![](https://i.imgur.com/ZhsZMcz.png)
 - Fires a burst of five bullets.  Only the first uses ammo
 - Fires vortex rockets that explode on impact
-- Crafted with vortex fragments
+- Crafted with 20 vortex fragments
