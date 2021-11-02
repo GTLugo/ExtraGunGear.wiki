@@ -5,6 +5,7 @@
 - [Shotguns](Shotguns)
 - [6-shooters](https://github.com/GTLugo/ExtraGunGear/wiki/6-shooters)
 - [single-shot rifles](https://github.com/GTLugo/ExtraGunGear/wiki/Single-shot-rifles)
+- [full-auto]()
 ## Ammo
 - [Ammo](Ammo)
 ## Equipment
