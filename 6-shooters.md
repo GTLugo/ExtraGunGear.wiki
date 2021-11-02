@@ -1,10 +1,10 @@
-### Notes
+## Notes
 
 - all guns in this catagorey have a uniqe ability to fire 6 bullet in rapid sucsession
 
-### Pre-hardmode
+## Pre-hardmode
 
-**peacekeeper**
+### peacekeeper
 
 "i'm feeling zesty!"
 
@@ -14,7 +14,7 @@
 - very weak knockback
 - crafted with 7 [Iron](https://terraria.fandom.com/wiki/Iron_Bar), and 3 of [any wood](https://terraria.fandom.com/wiki/Woods)
 
-**Rend Asunder**
+### Rend Asunder
 
 ![](http://i.imgur.com/nfPZokz.png)
 "An assassin's right hand man"
