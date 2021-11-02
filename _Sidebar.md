@@ -1,7 +1,7 @@
 [**Home**](Home)
 
 ## Guns
-- [Assault Rifles](Assault-Rifles)
+- [Burst-fire rifles](https://github.com/GTLugo/ExtraGunGear/wiki/Burst-fire-Rifles)
 - [Shotguns](Shotguns)
 - [6-shooters](https://github.com/GTLugo/ExtraGunGear/wiki/6-shooters)
 ## Ammo
