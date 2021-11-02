@@ -16,3 +16,4 @@
 - [Beskar](Beskar-Ore)
 ## NPCs
 - [Sun God](https://github.com/GTLugo/ExtraGunGear/wiki/Sun-God)
+- [skeleton rifleman](https://github.com/GTLugo/ExtraGunGear/wiki/skeleton-rifleman)
