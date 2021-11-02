@@ -27,8 +27,3 @@
 - Ranged attacks set enemies on fire
 - Decreases ranged damage by 4%
 - Crafted with Meteor Muzzle, Vertical Grip, and [Illegal gun parts](https://terraria.fandom.com/wiki/Illegal_Gun_Parts)
-
-### Recon visor
-- equipable on headgear slot
-- adds 2 defense
-- allows the user to see enemies through wall and other view-obstructing things
