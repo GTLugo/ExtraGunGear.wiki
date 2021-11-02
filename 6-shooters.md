@@ -5,6 +5,7 @@
 ### Pre-hardmode
 
 **peacekeeper**
+
 "i'm feeling zesty!"
 
 - 9 ranged damage 
