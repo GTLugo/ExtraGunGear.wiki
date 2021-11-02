@@ -12,4 +12,6 @@
 - [Tools](Tools)
 - [Super Soldier Serum](Super-Soldier-Serum)
 ## Materials
-- [Beskar Ore](Beskar-Ore)
+- [Beskar](Beskar-Ore)
+## NPCs
+- [Sun God]()
