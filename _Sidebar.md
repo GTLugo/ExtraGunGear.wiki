@@ -3,6 +3,7 @@
 ## Guns
 - [Assault Rifles](Assault-Rifles)
 - [Shotguns](Shotguns)
+- [6 shooters](6 shooters)
 ## Ammo
 - [Ammo](Ammo)
 ## Equipment
