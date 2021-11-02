@@ -3,15 +3,7 @@
 ![](http://i.imgur.com/TeMAu88.png)
 - An upgraded version of the Musket
 - Slowly reload,powerful bullets.
-- deals damage
 - Crafted with a [musket](https://terraria.fandom.com/wiki/Musket), 20 [Demonite Bars](https://terraria.fandom.com/wiki/Demonite_Bar), and 12 [Shadow scales](https://terraria.fandom.com/wiki/Shadow_Scale)
-
-### Rend Asunder
-![](http://i.imgur.com/nfPZokz.png)
-- An upgraded version of the Undertaker
-- Quick reload,weak bullets.
-- deals damage 
-- Crafted with an [Undertaker](https://terraria.fandom.com/wiki/The_Undertaker), 20 [Crimtane bars](https://terraria.fandom.com/wiki/Crimtane_Bar), and 30 [Tissue samples](https://terraria.fandom.com/wiki/Tissue_Sample)
 
 ### Hellfire Assault Rifle
 ![](https://i.imgur.com/DJVLods.png) 
